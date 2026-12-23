@@ -32,8 +32,8 @@
 <p>
   <img src="https://img.shields.io/badge/Python-121118?style=flat-square&logo=python&logoColor=ff2e55" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-121118?style=flat-square&logo=typescript&logoColor=38bdf8" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/VS%20Code%20Ext-121118?style=flat-square&logo=visualstudiocode&logoColor=818cf8" alt="VS Code Extensions" />
-  <img src="https://img.shields.io/badge/AI%20Agents-121118?style=flat-square&logo=openai&logoColor=c084fc" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/VS%20Code%20Ext-121118?style=flat-square&logo=vscodium&logoColor=818cf8" alt="VS Code Extensions" />
+  <img src="https://img.shields.io/badge/AI%20Agents-121118?style=flat-square&logo=githubcopilot&logoColor=c084fc" alt="AI Agents" />
   <img src="https://img.shields.io/badge/Quant%20%26%20TSL-121118?style=flat-square&logo=chartdotjs&logoColor=facc15" alt="Quant & TSL" />
 </p>
 
