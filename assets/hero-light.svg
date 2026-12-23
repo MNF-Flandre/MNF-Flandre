@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="MNF-Flandre — Scarlet Prism Light">
+  <defs>
+    <!-- Porcelain alabaster gallery gradient -->
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcfafc"/>
+      <stop offset="55%" stop-color="#f8f3f6"/>
+      <stop offset="100%" stop-color="#f3ebf1"/>
+    </linearGradient>
+
+    <linearGradient id="frame-grad-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#18121e" stop-opacity="0.09"/>
+      <stop offset="80%" stop-color="#6366f1" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#be123c" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <radialGradient id="bloom-crimson-l" cx="65%" cy="32%" r="36%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#fb7185" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#fcfafc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloom-prism-l" cx="84%" cy="56%" r="30%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#fcfafc" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="title-grad-l" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#141018"/>
+      <stop offset="72%" stop-color="#2b1925"/>
+      <stop offset="100%" stop-color="#9f1239"/>
+    </linearGradient>
+
+    <linearGradient id="spectrum-bar-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="18%" stop-color="#ea580c"/>
+      <stop offset="34%" stop-color="#ca8a04"/>
+      <stop offset="50%" stop-color="#059669"/>
+      <stop offset="66%" stop-color="#0284c7"/>
+      <stop offset="82%" stop-color="#4f46e5"/>
+      <stop offset="94%" stop-color="#9333ea" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="spine-grad-l" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be123c" stop-opacity="0.18"/>
+      <stop offset="30%" stop-color="#be123c" stop-opacity="0.72"/>
+      <stop offset="72%" stop-color="#3f3344" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="pulse-grad-l1" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#e11d48" stop-opacity="0.82"/>
+      <stop offset="72%" stop-color="#0284c7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#9333ea" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse-grad-l2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ea580c" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#be123c" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="eclipse-rim-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.88"/>
+      <stop offset="55%" stop-color="#9f1239" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.58"/>
+    </linearGradient>
+
+    <linearGradient id="veil-l1" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#e11d48" stop-opacity="0.16"/><stop offset="100%" stop-color="#e11d48" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ea580c" stop-opacity="0.15"/><stop offset="100%" stop-color="#ea580c" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l3" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#ca8a04" stop-opacity="0.14"/><stop offset="100%" stop-color="#ca8a04" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l4" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#059669" stop-opacity="0.14"/><stop offset="100%" stop-color="#059669" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#0284c7" stop-opacity="0.15"/><stop offset="100%" stop-color="#0284c7" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l6" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#4f46e5" stop-opacity="0.15"/><stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/></linearGradient>
+    <linearGradient id="veil-l7" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9333ea" stop-opacity="0.16"/><stop offset="100%" stop-color="#9333ea" stop-opacity="0"/></linearGradient>
+
+    <pattern id="dot-grid-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#18121e" fill-opacity="0.065"/>
+    </pattern>
+
+    <clipPath id="card-clip-l">
+      <rect x="0" y="0" width="1000" height="320" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .kicker {
+      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 3.2px;
+      fill: #6e5966;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 52px;
+      font-weight: 700;
+      letter-spacing: -1px;
+    }
+    .tagline {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0.4px;
+      fill: #5c4e59;
+    }
+    .meta {
+      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 2.5px;
+      fill: #7d6d7a;
+    }
+    .bloom-anim { animation: breathe 7s ease-in-out infinite; }
+    .beacon-ring { transform-origin: 60px 68px; animation: ping 2.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .orbit-cw { transform-origin: 642px 92px; animation: spin-cw 54s linear infinite; }
+    .orbit-ccw { transform-origin: 642px 92px; animation: spin-ccw 72s linear infinite; }
+    .pulse-1 { stroke-dasharray: 105 560; animation: flow-1 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+    .pulse-2 { stroke-dasharray: 72 520; animation: flow-2 7.4s cubic-bezier(0.4, 0, 0.2, 1) infinite; animation-delay: -2.4s; }
+    .gem { animation: levitate 4.8s ease-in-out infinite; }
+    .g1 { animation-delay: 0s; }
+    .g2 { animation-delay: -0.65s; }
+    .g3 { animation-delay: -1.3s; }
+    .g4 { animation-delay: -1.95s; }
+    .g5 { animation-delay: -2.6s; }
+    .g6 { animation-delay: -3.25s; }
+    .g7 { animation-delay: -3.9s; }
+
+    @keyframes breathe { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+    @keyframes ping { 0% { transform: scale(1); opacity: 0.8; } 75%, 100% { transform: scale(2.9); opacity: 0; } }
+    @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spin-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes flow-1 { from { stroke-dashoffset: 665; } to { stroke-dashoffset: 0; } }
+    @keyframes flow-2 { from { stroke-dashoffset: 592; } to { stroke-dashoffset: 0; } }
+    @keyframes levitate { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4.5px); } }
+  </style>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="1000" height="320" fill="url(#bg-light)"/>
+    <rect width="1000" height="320" fill="url(#dot-grid-l)"/>
+    <rect class="bloom-anim" width="1000" height="320" fill="url(#bloom-crimson-l)"/>
+    <rect class="bloom-anim" width="1000" height="320" fill="url(#bloom-prism-l)"/>
+
+    <line x1="536" y1="24" x2="536" y2="296" stroke="#18121e" stroke-opacity="0.065" stroke-width="1"/>
+
+    <g stroke="#18121e" stroke-opacity="0.2" stroke-width="1">
+      <path d="M18 24 H28 M23 19 V29"/>
+      <path d="M972 24 H982 M977 19 V29"/>
+      <path d="M18 296 H28 M23 291 V301"/>
+      <path d="M972 296 H982 M977 291 V301"/>
+    </g>
+
+    <!-- RIGHT ARTWORK -->
+    <g>
+      <circle cx="642" cy="92" r="76" fill="none" stroke="#18121e" stroke-opacity="0.08" stroke-width="0.8"/>
+      <g class="orbit-cw">
+        <circle cx="642" cy="92" r="60" fill="none" stroke="#be123c" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 8 22 8"/>
+        <circle cx="702" cy="92" r="2" fill="#e11d48" fill-opacity="0.88"/>
+        <circle cx="582" cy="92" r="1.4" fill="#7c3aed" fill-opacity="0.7"/>
+      </g>
+      <g class="orbit-ccw">
+        <circle cx="642" cy="92" r="42" fill="none" stroke="#3f3344" stroke-opacity="0.16" stroke-width="0.8" stroke-dasharray="2 6"/>
+        <circle cx="642" cy="50" r="1.6" fill="#0284c7" fill-opacity="0.75"/>
+      </g>
+
+      <!-- Crimson Moon Core -->
+      <circle cx="642" cy="92" r="22" fill="#ffffff" fill-opacity="0.9" stroke="url(#eclipse-rim-l)" stroke-width="1.4"/>
+      <circle cx="642" cy="92" r="16" fill="none" stroke="#be123c" stroke-opacity="0.25" stroke-width="0.7"/>
+      <path d="M642 84 L643.5 90.5 L650 92 L643.5 93.5 L642 100 L640.5 93.5 L634 92 L640.5 90.5 Z" fill="#be123c" fill-opacity="0.78"/>
+
+      <!-- Animated light-track filaments -->
+      <path d="M548 258 C660 225, 760 150, 956 104" fill="none" stroke="#18121e" stroke-opacity="0.07" stroke-width="1"/>
+      <path class="pulse-1" d="M548 258 C660 225, 760 150, 956 104" fill="none" stroke="url(#pulse-grad-l1)" stroke-width="1.8" stroke-linecap="round"/>
+
+      <path d="M575 242 C700 264, 825 220, 948 158" fill="none" stroke="#18121e" stroke-opacity="0.06" stroke-width="0.9"/>
+      <path class="pulse-2" d="M575 242 C700 264, 825 220, 948 158" fill="none" stroke="url(#pulse-grad-l2)" stroke-width="1.4" stroke-linecap="round"/>
+
+      <!-- Wing Spine -->
+      <path d="M585 224 Q725 112 940 92" fill="none" stroke="url(#spine-grad-l)" stroke-width="2" stroke-linecap="round"/>
+      <path d="M624 196 Q758 228 876 226" fill="none" stroke="#be123c" stroke-opacity="0.22" stroke-width="1" stroke-linecap="round"/>
+
+      <!-- Seven Faceted Stained-Glass Prism Crystals -->
+      <g>
+        <line x1="632" y1="191" x2="632" y2="210" stroke="#9f1239" stroke-opacity="0.45" stroke-width="0.9"/>
+        <circle cx="632" cy="191" r="2.2" fill="#e11d48"/>
+        <g class="gem g1">
+          <polygon points="625,228 639,228 643,276 621,276" fill="url(#veil-l1)"/>
+          <polygon points="632,208 625,222 632,237" fill="#f43f5e"/>
+          <polygon points="632,208 639,222 632,237" fill="#be123c"/>
+          <polygon points="632,208 628.5,222 632,226" fill="#ffffff" fill-opacity="0.6"/>
+          <polygon points="632,208 625,222 632,237 639,222" fill="none" stroke="#881337" stroke-opacity="0.45" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="669" y1="169" x2="669" y2="192" stroke="#c2410c" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="669" cy="169" r="2.2" fill="#ea580c"/>
+        <g class="gem g2">
+          <polygon points="662,211 676,211 680,262 658,262" fill="url(#veil-l2)"/>
+          <polygon points="669,190 662,205 669,221" fill="#fb923c"/>
+          <polygon points="669,190 676,205 669,221" fill="#c2410c"/>
+          <polygon points="669,190 665.5,205 669,209" fill="#ffffff" fill-opacity="0.6"/>
+          <polygon points="669,190 662,205 669,221 676,205" fill="none" stroke="#9a3412" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="709" y1="149" x2="709" y2="176" stroke="#a16207" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="709" cy="149" r="2.2" fill="#ca8a04"/>
+        <g class="gem g3">
+          <polygon points="702,196 716,196 720,250 698,250" fill="url(#veil-l3)"/>
+          <polygon points="709,174 702,190 709,206" fill="#facc15"/>
+          <polygon points="709,174 716,190 709,206" fill="#a16207"/>
+          <polygon points="709,174 705.5,190 709,194" fill="#ffffff" fill-opacity="0.65"/>
+          <polygon points="709,174 702,190 709,206 716,190" fill="none" stroke="#854d0e" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="751" y1="132" x2="751" y2="164" stroke="#047857" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="751" cy="132" r="2.2" fill="#059669"/>
+        <g class="gem g4">
+          <polygon points="744,184 758,184 762,242 740,242" fill="url(#veil-l4)"/>
+          <polygon points="751,162 744,178 751,195" fill="#34d399"/>
+          <polygon points="751,162 758,178 751,195" fill="#047857"/>
+          <polygon points="751,162 747.5,178 751,182" fill="#ffffff" fill-opacity="0.62"/>
+          <polygon points="751,162 744,178 751,195 758,178" fill="none" stroke="#065f46" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="795" y1="118" x2="795" y2="154" stroke="#0369a1" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="795" cy="118" r="2.2" fill="#0284c7"/>
+        <g class="gem g5">
+          <polygon points="788,175 802,175 806,236 784,236" fill="url(#veil-l5)"/>
+          <polygon points="795,152 788,169 795,186" fill="#38bdf8"/>
+          <polygon points="795,152 802,169 795,186" fill="#0369a1"/>
+          <polygon points="795,152 791.5,169 795,173" fill="#ffffff" fill-opacity="0.65"/>
+          <polygon points="795,152 788,169 795,186 802,169" fill="none" stroke="#075985" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="841" y1="107" x2="841" y2="147" stroke="#4338ca" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="841" cy="107" r="2.2" fill="#4f46e5"/>
+        <g class="gem g6">
+          <polygon points="834,168 848,168 852,232 830,232" fill="url(#veil-l6)"/>
+          <polygon points="841,145 834,162 841,180" fill="#818cf8"/>
+          <polygon points="841,145 848,162 841,180" fill="#4338ca"/>
+          <polygon points="841,145 837.5,162 841,166" fill="#ffffff" fill-opacity="0.62"/>
+          <polygon points="841,145 834,162 841,180 848,162" fill="none" stroke="#312e81" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+      <g>
+        <line x1="889" y1="98" x2="889" y2="142" stroke="#7e22ce" stroke-opacity="0.42" stroke-width="0.9"/>
+        <circle cx="889" cy="98" r="2.2" fill="#9333ea"/>
+        <g class="gem g7">
+          <polygon points="882,163 896,163 900,228 878,228" fill="url(#veil-l7)"/>
+          <polygon points="889,140 882,157 889,175" fill="#c084fc"/>
+          <polygon points="889,140 896,157 889,175" fill="#7e22ce"/>
+          <polygon points="889,140 885.5,157 889,161" fill="#ffffff" fill-opacity="0.65"/>
+          <polygon points="889,140 882,157 889,175 896,157" fill="none" stroke="#581c87" stroke-opacity="0.42" stroke-width="0.6"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- LEFT TYPOGRAPHY -->
+    <g>
+      <circle class="beacon-ring" cx="60" cy="68" r="3.5" fill="none" stroke="#e11d48" stroke-width="1.2"/>
+      <circle cx="60" cy="68" r="3.2" fill="#e11d48"/>
+      <text x="76" y="72" class="kicker">SCARLET PRISM  //  0x07</text>
+      <text x="54" y="150" class="title" fill="url(#title-grad-l)">MNF-Flandre</text>
+      <rect x="56" y="172" width="210" height="2" rx="1" fill="url(#spectrum-bar-l)"/>
+      <text x="56" y="212" class="tagline">Study hard for hard study.</text>
+      <g transform="translate(56, 266)">
+        <text x="0" y="0" class="meta">QUANT</text>
+        <polygon points="62,-4 66,-8 70,-4 66,0" fill="#e11d48" fill-opacity="0.9"/>
+        <text x="84" y="0" class="meta">AI AGENTS</text>
+        <polygon points="184,-4 188,-8 192,-4 188,0" fill="#0284c7" fill-opacity="0.85"/>
+        <text x="206" y="0" class="meta">SYSTEMS</text>
+      </g>
+    </g>
+
+    <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="15.5" fill="none" stroke="url(#frame-grad-l)" stroke-width="1.2"/>
+  </g>
+</svg>

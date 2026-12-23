@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="presentation">
+  <defs>
+    <linearGradient id="line-l" gradientUnits="userSpaceOnUse" x1="20" y1="12" x2="432" y2="12">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff2e55" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="line-r" gradientUnits="userSpaceOnUse" x1="568" y1="12" x2="980" y2="12">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .d { animation: glint 3.6s ease-in-out infinite; }
+    .d1 { animation-delay: 0s; }
+    .d2 { animation-delay: 0.25s; }
+    .d3 { animation-delay: 0.5s; }
+    .d4 { animation-delay: 0.75s; }
+    .d5 { animation-delay: 1.0s; }
+    .d6 { animation-delay: 1.25s; }
+    .d7 { animation-delay: 1.5s; }
+    @keyframes glint {
+      0%, 100% { opacity: 0.4; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <line x1="20" y1="12" x2="432" y2="12" stroke="url(#line-l)" stroke-width="1"/>
+  <line x1="568" y1="12" x2="980" y2="12" stroke="url(#line-r)" stroke-width="1"/>
+  <g>
+    <polygon class="d d1" points="452,8 456,12 452,16 448,12" fill="#ff2e55"/>
+    <polygon class="d d2" points="468,8 472,12 468,16 464,12" fill="#ff7a2f"/>
+    <polygon class="d d3" points="484,8 488,12 484,16 480,12" fill="#facc15"/>
+    <polygon class="d d4" points="500,7 505,12 500,17 495,12" fill="#34d399"/>
+    <polygon class="d d5" points="516,8 520,12 516,16 512,12" fill="#38bdf8"/>
+    <polygon class="d d6" points="532,8 536,12 532,16 528,12" fill="#818cf8"/>
+    <polygon class="d d7" points="548,8 552,12 548,16 544,12" fill="#c084fc"/>
+  </g>
+</svg>
