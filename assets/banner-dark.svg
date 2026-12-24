@@ -66,13 +66,16 @@
       <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
     </linearGradient>
 
-    <filter id="glow-d" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <radialGradient id="pearl-rose-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#f43f5e" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pearl-emerald-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.58"/>
+      <stop offset="45%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
   <style>
@@ -104,17 +107,20 @@
       fill: #64748b;
     }
     .breathe { animation: breathe 8s ease-in-out infinite; }
-    .dot-pulse { transform-origin: 32px 36px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
-    .orbit-slow { transform-origin: 738px 112px; animation: spin 64s linear infinite; }
+    .dot-pulse { transform-box: view-box; transform-origin: 32px 36px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .orbit-slow { transform-box: view-box; transform-origin: 738px 112px; animation: spin 64s linear infinite; }
     .float-a { animation: float-y 5.2s ease-in-out infinite; }
     .float-b { animation: float-y 6.2s ease-in-out infinite; animation-delay: -2.1s; }
-    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s ease-in-out infinite; }
+    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s linear infinite; }
 
     @keyframes breathe { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
     @keyframes ping { 0% { transform: scale(1); opacity: 0.75; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes float-y { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
     @keyframes glide { from { stroke-dashoffset: 530; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
   </style>
 
   <!-- Zero background fill, zero border: floats directly on GitHub canvas -->
@@ -141,7 +147,7 @@
       <circle cx="664" cy="112" r="1.5" fill="#f472b6" fill-opacity="0.68"/>
     </g>
 
-    <circle cx="738" cy="112" r="50" fill="#0d1117" fill-opacity="0.48" stroke="url(#dial-rim-d)" stroke-width="1.15" filter="url(#glow-d)"/>
+    <circle cx="738" cy="112" r="50" fill="#0d1117" fill-opacity="0.48" stroke="url(#dial-rim-d)" stroke-width="1.15"/>
     <circle cx="738" cy="70" r="1.4" fill="#e2e8f0" fill-opacity="0.82"/>
     <circle cx="738" cy="154" r="1.1" fill="#94a3b8" fill-opacity="0.42"/>
     <circle cx="696" cy="112" r="1.1" fill="#94a3b8" fill-opacity="0.42"/>
@@ -162,12 +168,12 @@
     <path d="M570 108 Q594 98 618 108" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="0.8"/>
     <g class="float-a">
       <line x1="582" y1="104" x2="582" y2="152" stroke="#f43f5e" stroke-opacity="0.34" stroke-width="0.75"/>
-      <circle cx="582" cy="156" r="4.8" fill="#f43f5e" fill-opacity="0.2" filter="url(#glow-d)"/>
+      <circle cx="582" cy="156" r="12" fill="url(#pearl-rose-d)"/>
       <circle cx="582" cy="156" r="2.5" fill="#fb7185"/>
     </g>
     <g class="float-b">
       <line x1="608" y1="104" x2="608" y2="170" stroke="#10b981" stroke-opacity="0.34" stroke-width="0.75"/>
-      <circle cx="608" cy="174" r="4.8" fill="#10b981" fill-opacity="0.2" filter="url(#glow-d)"/>
+      <circle cx="608" cy="174" r="12" fill="url(#pearl-emerald-d)"/>
       <circle cx="608" cy="174" r="2.5" fill="#34d399"/>
     </g>
 
@@ -189,6 +195,6 @@
     <!-- Silky horizon ribbon -->
     <path d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-d)" stroke-width="6.5" stroke-opacity="0.14" stroke-linecap="round"/>
     <path d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-d)" stroke-width="1.3" stroke-opacity="0.62" stroke-linecap="round"/>
-    <path class="ribbon-pulse" d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="#f9a8d4" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+    <path class="ribbon-pulse" d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-d)" stroke-width="2.1" stroke-opacity="0.95" stroke-linecap="round"/>
   </g>
 </svg>

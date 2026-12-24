@@ -95,16 +95,19 @@
       fill: #64748b;
     }
     .breathe { animation: breathe 8s ease-in-out infinite; }
-    .dot-pulse { transform-origin: 32px 36px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
-    .orbit-slow { transform-origin: 738px 112px; animation: spin 64s linear infinite; }
+    .dot-pulse { transform-box: view-box; transform-origin: 32px 36px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .orbit-slow { transform-box: view-box; transform-origin: 738px 112px; animation: spin 64s linear infinite; }
     .float-leaf { animation: float-y 5.6s ease-in-out infinite; }
-    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s ease-in-out infinite; }
+    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s linear infinite; }
 
     @keyframes breathe { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
     @keyframes ping { 0% { transform: scale(1); opacity: 0.72; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes float-y { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
     @keyframes glide { from { stroke-dashoffset: 530; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
   </style>
 
   <ellipse class="breathe" cx="738" cy="112" rx="158" ry="86" fill="url(#g-dial-l)"/>
@@ -169,6 +172,6 @@
 
     <path d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-l)" stroke-width="6.5" stroke-opacity="0.13" stroke-linecap="round"/>
     <path d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-l)" stroke-width="1.3" stroke-opacity="0.56" stroke-linecap="round"/>
-    <path class="ribbon-pulse" d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="#db2777" stroke-width="1.7" stroke-opacity="0.7" stroke-linecap="round"/>
+    <path class="ribbon-pulse" d="M518 206 C610 184, 686 224, 774 202 C846 184, 906 214, 968 196" fill="none" stroke="url(#ribbon-l)" stroke-width="2" stroke-opacity="0.9" stroke-linecap="round"/>
   </g>
 </svg>
