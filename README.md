@@ -1,12 +1,16 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img alt="MNF-Flandre" src="./assets/header-dark.svg" width="100%" />
-  </picture>
+  <a href="https://mnf-flandre.github.io" target="_blank" rel="noopener noreferrer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="MNF-Flandre" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
 </div>
 
-<br />
+<p align="right">
+  <sub><a href="https://mnf-flandre.github.io">Personal Site → mnf-flandre.github.io</a></sub>
+</p>
 
 ### About Me
 
