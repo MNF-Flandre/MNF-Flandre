@@ -1,83 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-label="MNF-Flandre — Reason Construct Light">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="MNF-Flandre Profile Banner Light">
   <defs>
-    <!-- Crisp technical drafting paper -->
-    <linearGradient id="bg-b-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#f8fafd"/>
-      <stop offset="55%" stop-color="#f2f6fc"/>
-      <stop offset="100%" stop-color="#edf3fa"/>
+    <!-- Warm porcelain-ivory morning gallery background -->
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcfbfe"/>
+      <stop offset="52%" stop-color="#f7f7fb"/>
+      <stop offset="100%" stop-color="#f2f6fa"/>
     </linearGradient>
 
-    <linearGradient id="frame-b-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.34"/>
-      <stop offset="48%" stop-color="#475569" stop-opacity="0.16"/>
-      <stop offset="80%" stop-color="#059669" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.32"/>
+    <linearGradient id="border-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#64748b" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0.2"/>
     </linearGradient>
 
-    <radialGradient id="bloom-reason-l" cx="68%" cy="44%" r="36%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#93c5fd" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#f8fafd" stop-opacity="0"/>
+    <!-- Soft watercolor morning light washes -->
+    <radialGradient id="wash-sky-l" cx="74%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="56%" stop-color="#bae6fd" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="bloom-sage-l" cx="88%" cy="78%" r="28%">
-      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.10"/>
-      <stop offset="55%" stop-color="#10b981" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#f8fafd" stop-opacity="0"/>
+    <radialGradient id="wash-dawn-l" cx="86%" cy="80%" r="32%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#c084fc" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="wash-sage-l" cx="62%" cy="68%" r="24%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="title-b-light" x1="0%" y1="0%" x2="100%" y2="18%">
+    <linearGradient id="title-light" x1="0%" y1="0%" x2="100%" y2="16%">
       <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="65%" stop-color="#1e293b"/>
+      <stop offset="68%" stop-color="#1e293b"/>
       <stop offset="100%" stop-color="#0369a1"/>
     </linearGradient>
 
-    <!-- 5-Character cohesive light calibration bar -->
-    <linearGradient id="cal-bar-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7"/>
-      <stop offset="26%" stop-color="#64748b"/>
-      <stop offset="50%" stop-color="#0369a1"/>
-      <stop offset="74%" stop-color="#059669"/>
-      <stop offset="90%" stop-color="#db2777" stop-opacity="0.82"/>
+    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.9"/>
+      <stop offset="28%" stop-color="#64748b" stop-opacity="0.65"/>
+      <stop offset="54%" stop-color="#0369a1" stop-opacity="0.72"/>
+      <stop offset="76%" stop-color="#059669" stop-opacity="0.75"/>
+      <stop offset="92%" stop-color="#db2777" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#db2777" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="chrono-rim-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#64748b" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.72"/>
+    <linearGradient id="dial-rim-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.45"/>
     </linearGradient>
 
-    <linearGradient id="lancet-light" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="hand-light" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="55%" stop-color="#475569"/>
-      <stop offset="100%" stop-color="#94a3b8"/>
+      <stop offset="60%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.5"/>
     </linearGradient>
 
-    <linearGradient id="wave-mizuki-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.25"/>
-      <stop offset="34%" stop-color="#9333ea" stop-opacity="0.78"/>
-      <stop offset="68%" stop-color="#db2777" stop-opacity="0.82"/>
-      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.32"/>
+    <linearGradient id="ribbon-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="24%" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="58%" stop-color="#a855f7" stop-opacity="0.68"/>
+      <stop offset="84%" stop-color="#db2777" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Fine CAD blue-slate drafting grid -->
-    <pattern id="blueprint-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#0284c7" stroke-opacity="0.075" stroke-width="0.6"/>
-      <circle cx="0" cy="0" r="0.85" fill="#0284c7" fill-opacity="0.16"/>
-    </pattern>
+    <linearGradient id="key-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="key-glow-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.35"/>
+    </linearGradient>
 
-    <clipPath id="clip-b-light">
-      <rect x="0" y="0" width="1000" height="330" rx="14"/>
+    <clipPath id="card-light">
+      <rect x="0" y="0" width="1000" height="300" rx="16"/>
     </clipPath>
   </defs>
 
   <style>
-    .kicker {
+    .eyebrow {
       font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
       font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      fill: #0369a1;
+      font-weight: 500;
+      letter-spacing: 3.4px;
+      fill: #64748b;
     }
     .title {
       font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -89,272 +96,105 @@
       font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
       font-size: 16px;
       font-weight: 400;
-      letter-spacing: 0.4px;
+      letter-spacing: 0.35px;
       fill: #475569;
     }
-    .meta {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 10.5px;
-      font-weight: 600;
-      letter-spacing: 2.2px;
-      fill: #1e293b;
-    }
-    .sub-telemetry {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 9.5px;
+    .domains {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
       font-weight: 500;
-      letter-spacing: 1.6px;
+      letter-spacing: 1.4px;
       fill: #64748b;
     }
-    .hud-label {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 9.5px;
-      font-weight: 600;
-      letter-spacing: 1.8px;
-      fill: #0369a1;
-    }
-    .hud-label-rose {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 9.5px;
-      font-weight: 600;
-      letter-spacing: 1.6px;
-      fill: #be185d;
-    }
-    .row-code {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 8.5px;
-      font-weight: 600;
-      letter-spacing: 1.1px;
-      fill: #1e293b;
-    }
-    .row-val {
-      font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 8px;
-      font-weight: 500;
-      letter-spacing: 0.8px;
-      fill: #64748b;
-    }
-    .bloom-anim { animation: breathe 7s ease-in-out infinite; }
-    .beacon-ring { transform-origin: 58px 58px; animation: ping 2.8s cubic-bezier(0, 0, 0.2, 1) infinite; }
-    .chrono-cw { transform-origin: 682px 144px; animation: spin-cw 48s linear infinite; }
-    .chrono-ccw { transform-origin: 682px 144px; animation: spin-ccw 64s linear infinite; }
-    .wave-flow { stroke-dasharray: 120 340; animation: flow 4.8s linear infinite; }
-    .node-pulse { animation: pulse-op 2.6s ease-in-out infinite; }
-    .cell-glow { animation: pulse-op 3.6s ease-in-out infinite; }
-    .c1 { animation-delay: 0s; }
-    .c2 { animation-delay: -0.6s; }
-    .c3 { animation-delay: -1.2s; }
-    .c4 { animation-delay: -1.8s; }
-    .c5 { animation-delay: -2.4s; }
+    .breathe { animation: breathe 8s ease-in-out infinite; }
+    .dot-pulse { transform-origin: 62px 62px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
+    .orbit-slow { transform-origin: 756px 140px; animation: spin 64s linear infinite; }
+    .float-leaf { animation: float-y 5.6s ease-in-out infinite; }
+    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s ease-in-out infinite; }
 
-    @keyframes breathe { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
-    @keyframes ping { 0% { transform: scale(1); opacity: 0.78; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
-    @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-    @keyframes spin-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-    @keyframes flow { from { stroke-dashoffset: 460; } to { stroke-dashoffset: 0; } }
-    @keyframes pulse-op { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
+    @keyframes ping { 0% { transform: scale(1); opacity: 0.72; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes float-y { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
+    @keyframes glide { from { stroke-dashoffset: 530; } to { stroke-dashoffset: 0; } }
   </style>
 
-  <g clip-path="url(#clip-b-light)">
-    <rect width="1000" height="330" fill="url(#bg-b-light)"/>
-    <rect width="1000" height="330" fill="url(#blueprint-grid-light)"/>
-    <rect class="bloom-anim" width="1000" height="330" fill="url(#bloom-reason-l)"/>
-    <rect class="bloom-anim" width="1000" height="330" fill="url(#bloom-sage-l)"/>
+  <g clip-path="url(#card-light)">
+    <rect width="1000" height="300" fill="url(#bg-light)"/>
+    <rect class="breathe" width="1000" height="300" fill="url(#wash-sky-l)"/>
+    <rect class="breathe" width="1000" height="300" fill="url(#wash-dawn-l)"/>
+    <rect width="1000" height="300" fill="url(#wash-sage-l)"/>
 
-    <line x1="510" y1="22" x2="510" y2="308" stroke="#0284c7" stroke-opacity="0.16" stroke-width="1"/>
-    <g stroke="#0369a1" stroke-opacity="0.28" stroke-width="1">
-      <path d="M18 24 H28 M23 19 V29"/>
-      <path d="M972 24 H982 M977 19 V29"/>
-      <path d="M18 306 H28 M23 301 V311"/>
-      <path d="M972 306 H982 M977 301 V311"/>
-    </g>
-
+    <!-- RIGHT SCULPTURAL ATMOSPHERE -->
     <g>
-      <polygon points="528,38 542,24 958,24 972,38 972,292 958,306 542,306 528,292" fill="#ffffff" fill-opacity="0.62" stroke="#0284c7" stroke-opacity="0.25" stroke-width="1"/>
-      <path d="M534 52 L546 34 H582 M966 52 L954 34 H918 M534 278 L546 296 H582 M966 278 L954 296 H918" fill="none" stroke="#64748b" stroke-opacity="0.45" stroke-width="1.2"/>
-
-      <!-- Project Bunny 19C Wireframe Emblem (Bronya) -->
-      <g transform="translate(562, 54)" stroke="#0284c7" stroke-width="1.15" fill="none">
-        <polygon points="-14,-8 -8,-20 -2,-8" fill="#e0f2fe"/>
-        <polygon points="2,-8 8,-20 14,-8" fill="#e0f2fe"/>
-        <polygon points="-16,-4 16,-4 19,6 10,15 -10,15 -19,6" fill="#ffffff" stroke-opacity="0.9"/>
-        <line x1="-9" y1="3" x2="-3" y2="3" stroke="#0369a1" stroke-width="1.6"/>
-        <line x1="3" y1="3" x2="9" y2="3" stroke="#0369a1" stroke-width="1.6"/>
-        <circle cx="0" cy="9" r="1.4" fill="#0284c7" stroke="none"/>
+      <g class="orbit-slow">
+        <circle cx="756" cy="140" r="88" fill="none" stroke="#0284c7" stroke-opacity="0.16" stroke-width="0.9"/>
+        <circle cx="844" cy="140" r="2.2" fill="#0284c7" fill-opacity="0.72"/>
+        <circle cx="668" cy="140" r="1.6" fill="#059669" fill-opacity="0.65"/>
       </g>
 
-      <!-- White Sakiko Ivory Keyboard Telemetry Bar -->
-      <g transform="translate(794, 34)">
-        <rect x="0" y="0" width="164" height="32" rx="4" fill="#fcfaf6" stroke="#94a3b8" stroke-opacity="0.55" stroke-width="0.9"/>
-        <g fill="#ffffff" stroke="#cbd5e1" stroke-width="0.65">
-          <rect x="8" y="6" width="12" height="20" rx="1"/>
-          <rect x="22" y="6" width="12" height="20" rx="1"/>
-          <rect x="36" y="6" width="12" height="20" rx="1"/>
-          <rect x="50" y="6" width="12" height="20" rx="1"/>
-          <rect x="64" y="6" width="12" height="20" rx="1"/>
-          <rect x="78" y="6" width="12" height="20" rx="1"/>
-          <rect x="92" y="6" width="12" height="20" rx="1"/>
-          <rect x="106" y="6" width="12" height="20" rx="1"/>
-          <rect x="120" y="6" width="12" height="20" rx="1"/>
-          <rect x="134" y="6" width="12" height="20" rx="1"/>
-        </g>
-        <rect x="22" y="6" width="12" height="20" rx="1" fill="#bae6fd" stroke="#0284c7" stroke-width="0.7"/>
-        <rect x="78" y="6" width="12" height="20" rx="1" fill="#fef3c7" stroke="#d97706" stroke-width="0.7"/>
-        <rect x="120" y="6" width="12" height="20" rx="1" fill="#e0f2fe" stroke="#0369a1" stroke-width="0.7"/>
-        <g fill="#334155" stroke="#1e293b" stroke-width="0.4">
-          <rect x="17" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="31" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="59" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="73" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="87" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="115" y="6" width="7" height="12" rx="0.8"/>
-          <rect x="129" y="6" width="7" height="12" rx="0.8"/>
-        </g>
-        <polygon points="154,12 158,16 154,20 150,16" fill="#0284c7"/>
+      <!-- Minimalist daylight timepiece (12:00) -->
+      <circle cx="756" cy="140" r="58" fill="#ffffff" fill-opacity="0.82" stroke="url(#dial-rim-light)" stroke-width="1.2"/>
+      <circle cx="756" cy="91" r="1.5" fill="#1e293b" fill-opacity="0.78"/>
+      <circle cx="756" cy="189" r="1.2" fill="#64748b" fill-opacity="0.45"/>
+      <circle cx="707" cy="140" r="1.2" fill="#64748b" fill-opacity="0.45"/>
+      <circle cx="805" cy="140" r="1.2" fill="#64748b" fill-opacity="0.45"/>
+      <polygon points="756,96 758.4,132 756,144 753.6,132" fill="url(#hand-light)"/>
+      <polygon points="756,109 759.6,136 756,149 752.4,136" fill="#64748b" fill-opacity="0.45"/>
+      <circle cx="756" cy="140" r="3" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
+      <circle cx="756" cy="140" r="1.3" fill="#059669"/>
+
+      <!-- Quiet geometric crystal crest -->
+      <g transform="translate(650, 74)" fill="none" stroke="#0284c7" stroke-opacity="0.48" stroke-width="1">
+        <polygon points="0,-13 11.5,-6.5 11.5,6.5 0,13 -11.5,6.5 -11.5,-6.5" fill="#e0f2fe" fill-opacity="0.55"/>
+        <path d="M-7 -12 L-4 -19 L-1 -12 M1 -12 L4 -19 L7 -12" stroke-opacity="0.45"/>
+        <circle cx="0" cy="0" r="1.6" fill="#0284c7" fill-opacity="0.72" stroke="none"/>
       </g>
 
-      <!-- Sakuya Steel-Silver Chronometer Dial -->
+      <!-- Warm ivory floating piano keys silhouette (upper-right, unboxed) -->
+      <g transform="translate(848, 64)">
+        <rect x="0" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
+        <rect x="14" y="6" width="11" height="48" rx="2" fill="url(#key-glow-light)" stroke="#7dd3fc" stroke-opacity="0.75" stroke-width="0.6"/>
+        <rect x="28" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
+        <rect x="42" y="12" width="11" height="42" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
+        <rect x="56" y="4" width="11" height="50" rx="2" fill="url(#key-glow-light)" stroke="#f59e0b" stroke-opacity="0.42" stroke-width="0.6"/>
+        <rect x="70" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
+        <rect x="84" y="14" width="11" height="40" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
+        <rect x="9" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
+        <rect x="23" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
+        <rect x="51" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
+        <rect x="65" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
+      </g>
+
+      <!-- Minimalist botanical sage sprig (left of dial, light duality) -->
+      <g class="float-leaf">
+        <path d="M604 218 Q618 178 646 154" fill="none" stroke="#059669" stroke-opacity="0.45" stroke-width="1.15" stroke-linecap="round"/>
+        <path d="M618 188 C602 182, 599 169, 613 171 C621 173, 622 182, 618 188 Z" fill="#10b981" fill-opacity="0.26" stroke="#059669" stroke-opacity="0.52" stroke-width="0.8"/>
+        <path d="M628 175 C642 174, 646 186, 633 188 C626 189, 624 180, 628 175 Z" fill="#34d399" fill-opacity="0.3" stroke="#059669" stroke-opacity="0.5" stroke-width="0.8"/>
+        <path d="M645 155 C640 142, 652 138, 654 150 C655 155, 649 158, 645 155 Z" fill="#10b981" fill-opacity="0.24" stroke="#059669" stroke-opacity="0.48" stroke-width="0.8"/>
+      </g>
+
+      <!-- Silky dawn-rose ribbon sweeping across lower-right horizon -->
       <g>
-        <circle cx="682" cy="144" r="94" fill="none" stroke="#0284c7" stroke-opacity="0.18" stroke-width="1"/>
-        <g stroke="#475569" stroke-opacity="0.55" stroke-width="1">
-          <line x1="682" y1="50" x2="682" y2="59"/>
-          <line x1="682" y1="229" x2="682" y2="238"/>
-          <line x1="588" y1="144" x2="597" y2="144"/>
-          <line x1="767" y1="144" x2="776" y2="144"/>
-          <line x1="729" y1="62.6" x2="724.5" y2="70.4"/>
-          <line x1="763.4" y1="97" x2="755.6" y2="101.5"/>
-          <line x1="763.4" y1="191" x2="755.6" y2="186.5"/>
-          <line x1="729" y1="225.4" x2="724.5" y2="217.6"/>
-          <line x1="635" y1="225.4" x2="639.5" y2="217.6"/>
-          <line x1="600.6" y1="191" x2="608.4" y2="186.5"/>
-          <line x1="600.6" y1="97" x2="608.4" y2="101.5"/>
-          <line x1="635" y1="62.6" x2="639.5" y2="70.4"/>
-        </g>
-        <g class="chrono-cw">
-          <circle cx="682" cy="144" r="82" fill="none" stroke="#0284c7" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="6 9 28 9"/>
-          <circle cx="764" cy="144" r="2.3" fill="#0284c7"/>
-          <circle cx="600" cy="144" r="1.8" fill="#059669"/>
-        </g>
-        <g class="chrono-ccw">
-          <circle cx="682" cy="144" r="66" fill="none" stroke="#475569" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="2 7 14 7"/>
-          <polygon points="682,74 685,78 682,82 679,78" fill="#334155" fill-opacity="0.85"/>
-          <polygon points="682,206 685,210 682,214 679,210" fill="#0284c7" fill-opacity="0.78"/>
-        </g>
-        <circle cx="682" cy="144" r="50" fill="#ffffff" fill-opacity="0.95" stroke="url(#chrono-rim-light)" stroke-width="1.6"/>
-        <circle cx="682" cy="144" r="42" fill="none" stroke="#64748b" stroke-opacity="0.28" stroke-width="0.8" stroke-dasharray="1.5 4"/>
-        <polygon points="682,116 706,130 706,158 682,172 658,158 658,130" fill="none" stroke="#0284c7" stroke-opacity="0.3" stroke-width="0.85"/>
-        <polygon points="682,99 685,134 682,148 679,134" fill="url(#lancet-light)" stroke="#0f172a" stroke-opacity="0.45" stroke-width="0.5"/>
-        <polygon points="682,111 686.5,140 682,155 677.5,140" fill="#64748b" fill-opacity="0.68"/>
-        <circle cx="682" cy="144" r="4.2" fill="#f8fafc" stroke="#334155" stroke-width="1.2"/>
-        <circle cx="682" cy="144" r="1.8" fill="#059669"/>
-      </g>
-
-      <!-- Mutsumi Botanical-Sage Status Nodes & Guitar-Harmonic Rings -->
-      <g>
-        <circle cx="566" cy="156" r="18" fill="none" stroke="#059669" stroke-opacity="0.32" stroke-width="0.9"/>
-        <circle cx="566" cy="156" r="12" fill="none" stroke="#10b981" stroke-opacity="0.45" stroke-width="0.8" stroke-dasharray="2 3"/>
-        <line x1="544" y1="149" x2="588" y2="149" stroke="#64748b" stroke-opacity="0.26" stroke-width="0.6"/>
-        <line x1="544" y1="156" x2="588" y2="156" stroke="#64748b" stroke-opacity="0.26" stroke-width="0.6"/>
-        <line x1="544" y1="163" x2="588" y2="163" stroke="#64748b" stroke-opacity="0.26" stroke-width="0.6"/>
-        <path d="M566 174 Q560 198 584 218" fill="none" stroke="#059669" stroke-opacity="0.45" stroke-width="1.1"/>
-        <path d="M584 218 Q606 216 626 206" fill="none" stroke="#10b981" stroke-opacity="0.4" stroke-width="1"/>
-        <path d="M564 192 C554 188, 550 196, 558 201 C562 203, 565 198, 564 192 Z" fill="#10b981" fill-opacity="0.32" stroke="#059669" stroke-width="0.8"/>
-        <path d="M572 204 C582 199, 584 207, 576 211 C572 213, 570 208, 572 204 Z" fill="#34d399" fill-opacity="0.35" stroke="#059669" stroke-width="0.8"/>
-        <circle cx="566" cy="156" r="4.2" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
-        <circle class="node-pulse" cx="566" cy="156" r="2" fill="#10b981"/>
-        <circle cx="584" cy="218" r="4.5" fill="#ffffff" stroke="#059669" stroke-width="1.2"/>
-        <circle class="node-pulse" cx="584" cy="218" r="2" fill="#059669"/>
-      </g>
-
-      <!-- 5-Node Construct Telemetry Module (Bronya, Sakuya, Sakiko, Mutsumi, Mizuki) -->
-      <g>
-        <text x="886" y="88" text-anchor="middle" class="hud-label">PHASE TELEMETRY</text>
-        <rect x="812" y="96" width="148" height="142" rx="6" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="0.9"/>
-
-        <!-- Row 1: Bronya 19C -->
-        <g class="cell-glow c1">
-          <polygon points="823,109 826.5,112.5 823,116 819.5,112.5" fill="#0284c7"/>
-          <text x="833" y="114" class="row-code">BRONYA-19C</text>
-          <text x="949" y="114" text-anchor="end" class="row-val">CAD</text>
-          <rect x="833" y="119" width="116" height="3.5" rx="1.75" fill="#e2e8f0"/>
-          <rect x="833" y="119" width="108" height="3.5" rx="1.75" fill="#0284c7" fill-opacity="0.9"/>
-        </g>
-
-        <!-- Row 2: Sakuya Chronometer -->
-        <g class="cell-glow c2">
-          <polygon points="823,135 826.5,138.5 823,142 819.5,138.5" fill="#475569"/>
-          <text x="833" y="140" class="row-code">SAKUYA-CLK</text>
-          <text x="949" y="140" text-anchor="end" class="row-val">12:00</text>
-          <rect x="833" y="145" width="116" height="3.5" rx="1.75" fill="#e2e8f0"/>
-          <rect x="833" y="145" width="98" height="3.5" rx="1.75" fill="#475569" fill-opacity="0.86"/>
-        </g>
-
-        <!-- Row 3: White Sakiko -->
-        <g class="cell-glow c3">
-          <polygon points="823,161 826.5,164.5 823,168 819.5,164.5" fill="#0369a1"/>
-          <text x="833" y="166" class="row-code">SAKIKO-KEY</text>
-          <text x="949" y="166" text-anchor="end" class="row-val">LIGHT</text>
-          <rect x="833" y="171" width="116" height="3.5" rx="1.75" fill="#e2e8f0"/>
-          <rect x="833" y="171" width="104" height="3.5" rx="1.75" fill="#0369a1" fill-opacity="0.86"/>
-        </g>
-
-        <!-- Row 4: Mutsumi -->
-        <g class="cell-glow c4">
-          <polygon points="823,187 826.5,190.5 823,194 819.5,190.5" fill="#059669"/>
-          <text x="833" y="192" class="row-code">MUTSUMI-ND</text>
-          <text x="949" y="192" text-anchor="end" class="row-val">SAGE</text>
-          <rect x="833" y="197" width="116" height="3.5" rx="1.75" fill="#e2e8f0"/>
-          <rect x="833" y="197" width="92" height="3.5" rx="1.75" fill="#059669" fill-opacity="0.88"/>
-        </g>
-
-        <!-- Row 5: Mizuki 07:00 -->
-        <g class="cell-glow c5">
-          <polygon points="823,213 826.5,216.5 823,220 819.5,216.5" fill="#db2777"/>
-          <text x="833" y="218" class="row-code">MIZUKI-07H</text>
-          <text x="949" y="218" text-anchor="end" class="row-val">WAV</text>
-          <rect x="833" y="223" width="116" height="3.5" rx="1.75" fill="#e2e8f0"/>
-          <rect x="833" y="223" width="102" height="3.5" rx="1.75" fill="#db2777" fill-opacity="0.88"/>
-        </g>
-      </g>
-
-      <text x="682" y="258" text-anchor="middle" class="hud-label">12:00 // CHRONO SYNC</text>
-      <text x="886" y="258" text-anchor="middle" class="hud-label-rose">07:00 PHASE</text>
-
-      <!-- Mizuki Translucent Rose-Violet Signal Wave -->
-      <g>
-        <line x1="544" y1="283" x2="956" y2="283" stroke="#9333ea" stroke-opacity="0.22" stroke-width="0.8"/>
-        <g stroke="#db2777" stroke-opacity="0.35" stroke-width="0.8">
-          <line x1="580" y1="280" x2="580" y2="286"/>
-          <line x1="640" y1="280" x2="640" y2="286"/>
-          <line x1="700" y1="280" x2="700" y2="286"/>
-          <line x1="760" y1="280" x2="760" y2="286"/>
-          <line x1="820" y1="280" x2="820" y2="286"/>
-          <line x1="880" y1="280" x2="880" y2="286"/>
-          <line x1="940" y1="280" x2="940" y2="286"/>
-        </g>
-        <path d="M544 283 C574 268, 604 298, 634 283 C664 268, 694 298, 724 283 C754 268, 784 298, 814 283 C844 268, 874 298, 904 283 C924 273, 942 290, 956 283" fill="none" stroke="#db2777" stroke-opacity="0.24" stroke-width="1.4"/>
-        <path class="wave-flow" d="M544 283 C574 268, 604 298, 634 283 C664 268, 694 298, 724 283 C754 268, 784 298, 814 283 C844 268, 874 298, 904 283 C924 273, 942 290, 956 283" fill="none" stroke="url(#wave-mizuki-light)" stroke-width="2" stroke-linecap="round"/>
+        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-light)" stroke-width="7" stroke-opacity="0.14" stroke-linecap="round"/>
+        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-light)" stroke-width="1.35" stroke-opacity="0.58" stroke-linecap="round"/>
+        <path class="ribbon-pulse" d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="#db2777" stroke-width="1.8" stroke-opacity="0.72" stroke-linecap="round"/>
       </g>
     </g>
 
-    <!-- LEFT EDITORIAL TYPOGRAPHY -->
+    <!-- LEFT MINIMAL EDITORIAL TYPOGRAPHY -->
     <g>
-      <circle class="beacon-ring" cx="58" cy="58" r="3.4" fill="none" stroke="#0284c7" stroke-width="1.2"/>
-      <circle cx="58" cy="58" r="3.2" fill="#0284c7"/>
-      <text x="74" y="62" class="kicker">REASON CONSTRUCT // 12:00 SYNC</text>
-      <text x="52" y="134" class="title" fill="url(#title-b-light)">MNF-Flandre</text>
-      <rect x="54" y="156" width="248" height="2.4" rx="1.2" fill="url(#cal-bar-light)"/>
-      <text x="54" y="196" class="tagline">Study hard for hard study.</text>
-      <g transform="translate(54, 244)">
-        <text x="0" y="0" class="meta">QUANT</text>
-        <polygon points="60,-4 64,-8 68,-4 64,0" fill="#0284c7"/>
-        <text x="82" y="0" class="meta">AI AGENTS</text>
-        <polygon points="180,-4 184,-8 188,-4 184,0" fill="#059669"/>
-        <text x="202" y="0" class="meta">SYSTEMS</text>
-      </g>
-      <text x="54" y="286" class="sub-telemetry">CHASSIS: BRONYA-19C  ·  MODE: SAKIKO / MUTSUMI</text>
+      <circle class="dot-pulse" cx="62" cy="62" r="3" fill="none" stroke="#0284c7" stroke-width="1"/>
+      <circle cx="62" cy="62" r="2.8" fill="#0284c7"/>
+      <text x="78" y="66" class="eyebrow">12:00  ·  07:00</text>
+
+      <text x="58" y="138" class="title" fill="url(#title-light)">MNF-Flandre</text>
+      <rect x="60" y="160" width="184" height="1.8" rx="0.9" fill="url(#accent-light)"/>
+
+      <text x="60" y="198" class="tagline">Study hard for hard study.</text>
+      <text x="60" y="248" class="domains">Quant   ·   AI Agents   ·   Systems</text>
     </g>
 
-    <rect x="0.75" y="0.75" width="998.5" height="328.5" rx="13.5" fill="none" stroke="url(#frame-b-light)" stroke-width="1.2"/>
+    <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="15.5" fill="none" stroke="url(#border-light)" stroke-width="1"/>
   </g>
 </svg>
