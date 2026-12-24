@@ -1,200 +1,140 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="MNF-Flandre Profile Banner Light">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="MNF-Flandre Atmospheric Header Light">
   <defs>
-    <!-- Warm porcelain-ivory morning gallery background -->
-    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#fcfbfe"/>
-      <stop offset="52%" stop-color="#f7f7fb"/>
-      <stop offset="100%" stop-color="#f2f6fa"/>
-    </linearGradient>
-
-    <linearGradient id="border-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22"/>
-      <stop offset="50%" stop-color="#64748b" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#db2777" stop-opacity="0.2"/>
-    </linearGradient>
-
-    <!-- Soft watercolor morning light washes -->
-    <radialGradient id="wash-sky-l" cx="74%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
-      <stop offset="56%" stop-color="#bae6fd" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
+    <!-- Soft localized watercolor light washes fading to 0 well before any SVG edge -->
+    <radialGradient id="glow-center-l" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.11"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.04"/>
+      <stop offset="85%" stop-color="#bae6fd" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#bae6fd" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="wash-dawn-l" cx="86%" cy="80%" r="32%">
-      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.11"/>
-      <stop offset="55%" stop-color="#c084fc" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
+    <radialGradient id="glow-right-l" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.04"/>
+      <stop offset="88%" stop-color="#fef3c7" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="wash-sage-l" cx="62%" cy="68%" r="24%">
+    <radialGradient id="glow-left-l" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#10b981" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#fcfbfe" stop-opacity="0"/>
+      <stop offset="56%" stop-color="#a7f3d0" stop-opacity="0.03"/>
+      <stop offset="86%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="title-light" x1="0%" y1="0%" x2="100%" y2="16%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="68%" stop-color="#1e293b"/>
-      <stop offset="100%" stop-color="#0369a1"/>
+    <linearGradient id="dial-rim-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.46"/>
     </linearGradient>
 
-    <linearGradient id="accent-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.9"/>
-      <stop offset="28%" stop-color="#64748b" stop-opacity="0.65"/>
-      <stop offset="54%" stop-color="#0369a1" stop-opacity="0.72"/>
-      <stop offset="76%" stop-color="#059669" stop-opacity="0.75"/>
-      <stop offset="92%" stop-color="#db2777" stop-opacity="0.65"/>
+    <linearGradient id="hand-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="60%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon-l" gradientUnits="userSpaceOnUse" x1="80" y1="176" x2="920" y2="176">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#0284c7" stop-opacity="0.38"/>
+      <stop offset="44%" stop-color="#6366f1" stop-opacity="0.52"/>
+      <stop offset="70%" stop-color="#a855f7" stop-opacity="0.65"/>
+      <stop offset="86%" stop-color="#db2777" stop-opacity="0.58"/>
       <stop offset="100%" stop-color="#db2777" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="dial-rim-light" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.52"/>
-      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#059669" stop-opacity="0.45"/>
+    <linearGradient id="key-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.72"/>
+      <stop offset="82%" stop-color="#e2e8f0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0"/>
     </linearGradient>
-
-    <linearGradient id="hand-light" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#1e293b"/>
-      <stop offset="60%" stop-color="#475569"/>
-      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.5"/>
+    <linearGradient id="key-hi-l" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.82"/>
+      <stop offset="82%" stop-color="#fef3c7" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0"/>
     </linearGradient>
-
-    <linearGradient id="ribbon-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284c7" stop-opacity="0"/>
-      <stop offset="24%" stop-color="#6366f1" stop-opacity="0.45"/>
-      <stop offset="58%" stop-color="#a855f7" stop-opacity="0.68"/>
-      <stop offset="84%" stop-color="#db2777" stop-opacity="0.68"/>
-      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="key-light" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.3"/>
-    </linearGradient>
-    <linearGradient id="key-glow-light" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#fef3c7" stop-opacity="0.35"/>
-    </linearGradient>
-
-    <clipPath id="card-light">
-      <rect x="0" y="0" width="1000" height="300" rx="16"/>
-    </clipPath>
   </defs>
 
   <style>
-    .eyebrow {
+    .time-whisper {
       font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 500;
-      letter-spacing: 3.4px;
-      fill: #64748b;
-    }
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 50px;
-      font-weight: 700;
-      letter-spacing: -1px;
-    }
-    .tagline {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      font-weight: 400;
-      letter-spacing: 0.35px;
-      fill: #475569;
-    }
-    .domains {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 12.5px;
-      font-weight: 500;
-      letter-spacing: 1.4px;
-      fill: #64748b;
+      letter-spacing: 3.6px;
+      fill: #94a3b8;
     }
     .breathe { animation: breathe 8s ease-in-out infinite; }
-    .dot-pulse { transform-origin: 62px 62px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
-    .orbit-slow { transform-origin: 756px 140px; animation: spin 64s linear infinite; }
+    .orbit-slow { transform-origin: 500px 96px; animation: spin 64s linear infinite; }
     .float-leaf { animation: float-y 5.6s ease-in-out infinite; }
-    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s ease-in-out infinite; }
+    .ribbon-pulse { stroke-dasharray: 130 740; animation: glide 7.2s ease-in-out infinite; }
 
     @keyframes breathe { 0%, 100% { opacity: 0.82; } 50% { opacity: 1; } }
-    @keyframes ping { 0% { transform: scale(1); opacity: 0.72; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes float-y { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3.5px); } }
-    @keyframes glide { from { stroke-dashoffset: 530; } to { stroke-dashoffset: 0; } }
+    @keyframes glide { from { stroke-dashoffset: 870; } to { stroke-dashoffset: 0; } }
   </style>
 
-  <g clip-path="url(#card-light)">
-    <rect width="1000" height="300" fill="url(#bg-light)"/>
-    <rect class="breathe" width="1000" height="300" fill="url(#wash-sky-l)"/>
-    <rect class="breathe" width="1000" height="300" fill="url(#wash-dawn-l)"/>
-    <rect width="1000" height="300" fill="url(#wash-sage-l)"/>
+  <!-- 100% transparent background: localized watercolor light washes -->
+  <ellipse class="breathe" cx="500" cy="96" rx="190" ry="86" fill="url(#glow-center-l)"/>
+  <ellipse class="breathe" cx="706" cy="94" rx="120" ry="66" fill="url(#glow-right-l)"/>
+  <ellipse cx="284" cy="120" rx="108" ry="64" fill="url(#glow-left-l)"/>
 
-    <!-- RIGHT SCULPTURAL ATMOSPHERE -->
-    <g>
-      <g class="orbit-slow">
-        <circle cx="756" cy="140" r="88" fill="none" stroke="#0284c7" stroke-opacity="0.16" stroke-width="0.9"/>
-        <circle cx="844" cy="140" r="2.2" fill="#0284c7" fill-opacity="0.72"/>
-        <circle cx="668" cy="140" r="1.6" fill="#059669" fill-opacity="0.65"/>
-      </g>
-
-      <!-- Minimalist daylight timepiece (12:00) -->
-      <circle cx="756" cy="140" r="58" fill="#ffffff" fill-opacity="0.82" stroke="url(#dial-rim-light)" stroke-width="1.2"/>
-      <circle cx="756" cy="91" r="1.5" fill="#1e293b" fill-opacity="0.78"/>
-      <circle cx="756" cy="189" r="1.2" fill="#64748b" fill-opacity="0.45"/>
-      <circle cx="707" cy="140" r="1.2" fill="#64748b" fill-opacity="0.45"/>
-      <circle cx="805" cy="140" r="1.2" fill="#64748b" fill-opacity="0.45"/>
-      <polygon points="756,96 758.4,132 756,144 753.6,132" fill="url(#hand-light)"/>
-      <polygon points="756,109 759.6,136 756,149 752.4,136" fill="#64748b" fill-opacity="0.45"/>
-      <circle cx="756" cy="140" r="3" fill="#ffffff" stroke="#334155" stroke-width="1.1"/>
-      <circle cx="756" cy="140" r="1.3" fill="#059669"/>
-
-      <!-- Quiet geometric crystal crest -->
-      <g transform="translate(650, 74)" fill="none" stroke="#0284c7" stroke-opacity="0.48" stroke-width="1">
-        <polygon points="0,-13 11.5,-6.5 11.5,6.5 0,13 -11.5,6.5 -11.5,-6.5" fill="#e0f2fe" fill-opacity="0.55"/>
-        <path d="M-7 -12 L-4 -19 L-1 -12 M1 -12 L4 -19 L7 -12" stroke-opacity="0.45"/>
-        <circle cx="0" cy="0" r="1.6" fill="#0284c7" fill-opacity="0.72" stroke="none"/>
-      </g>
-
-      <!-- Warm ivory floating piano keys silhouette (upper-right, unboxed) -->
-      <g transform="translate(848, 64)">
-        <rect x="0" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
-        <rect x="14" y="6" width="11" height="48" rx="2" fill="url(#key-glow-light)" stroke="#7dd3fc" stroke-opacity="0.75" stroke-width="0.6"/>
-        <rect x="28" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
-        <rect x="42" y="12" width="11" height="42" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
-        <rect x="56" y="4" width="11" height="50" rx="2" fill="url(#key-glow-light)" stroke="#f59e0b" stroke-opacity="0.42" stroke-width="0.6"/>
-        <rect x="70" y="10" width="11" height="44" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
-        <rect x="84" y="14" width="11" height="40" rx="2" fill="url(#key-light)" stroke="#cbd5e1" stroke-opacity="0.7" stroke-width="0.6"/>
-        <rect x="9" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
-        <rect x="23" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
-        <rect x="51" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
-        <rect x="65" y="6" width="6.5" height="22" rx="1.2" fill="#475569" fill-opacity="0.45"/>
-      </g>
-
-      <!-- Minimalist botanical sage sprig (left of dial, light duality) -->
-      <g class="float-leaf">
-        <path d="M604 218 Q618 178 646 154" fill="none" stroke="#059669" stroke-opacity="0.45" stroke-width="1.15" stroke-linecap="round"/>
-        <path d="M618 188 C602 182, 599 169, 613 171 C621 173, 622 182, 618 188 Z" fill="#10b981" fill-opacity="0.26" stroke="#059669" stroke-opacity="0.52" stroke-width="0.8"/>
-        <path d="M628 175 C642 174, 646 186, 633 188 C626 189, 624 180, 628 175 Z" fill="#34d399" fill-opacity="0.3" stroke="#059669" stroke-opacity="0.5" stroke-width="0.8"/>
-        <path d="M645 155 C640 142, 652 138, 654 150 C655 155, 649 158, 645 155 Z" fill="#10b981" fill-opacity="0.24" stroke="#059669" stroke-opacity="0.48" stroke-width="0.8"/>
-      </g>
-
-      <!-- Silky dawn-rose ribbon sweeping across lower-right horizon -->
-      <g>
-        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-light)" stroke-width="7" stroke-opacity="0.14" stroke-linecap="round"/>
-        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-light)" stroke-width="1.35" stroke-opacity="0.58" stroke-linecap="round"/>
-        <path class="ribbon-pulse" d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="#db2777" stroke-width="1.8" stroke-opacity="0.72" stroke-linecap="round"/>
-      </g>
+  <!-- CENTER: Minimalist daylight timepiece (12:00) -->
+  <g>
+    <g class="orbit-slow">
+      <circle cx="500" cy="96" r="74" fill="none" stroke="#0284c7" stroke-opacity="0.16" stroke-width="0.85"/>
+      <circle cx="574" cy="96" r="2.1" fill="#0284c7" fill-opacity="0.72"/>
+      <circle cx="426" cy="96" r="1.5" fill="#059669" fill-opacity="0.68"/>
     </g>
 
-    <!-- LEFT MINIMAL EDITORIAL TYPOGRAPHY -->
-    <g>
-      <circle class="dot-pulse" cx="62" cy="62" r="3" fill="none" stroke="#0284c7" stroke-width="1"/>
-      <circle cx="62" cy="62" r="2.8" fill="#0284c7"/>
-      <text x="78" y="66" class="eyebrow">12:00  ·  07:00</text>
+    <circle cx="500" cy="96" r="49" fill="#ffffff" fill-opacity="0.78" stroke="url(#dial-rim-l)" stroke-width="1.15"/>
+    <circle cx="500" cy="55" r="1.4" fill="#1e293b" fill-opacity="0.78"/>
+    <circle cx="500" cy="137" r="1.1" fill="#64748b" fill-opacity="0.42"/>
+    <circle cx="459" cy="96" r="1.1" fill="#64748b" fill-opacity="0.42"/>
+    <circle cx="541" cy="96" r="1.1" fill="#64748b" fill-opacity="0.42"/>
 
-      <text x="58" y="138" class="title" fill="url(#title-light)">MNF-Flandre</text>
-      <rect x="60" y="160" width="184" height="1.8" rx="0.9" fill="url(#accent-light)"/>
-
-      <text x="60" y="198" class="tagline">Study hard for hard study.</text>
-      <text x="60" y="248" class="domains">Quant   ·   AI Agents   ·   Systems</text>
-    </g>
-
-    <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="15.5" fill="none" stroke="url(#border-light)" stroke-width="1"/>
+    <polygon points="500,59 502.2,89 500,100 497.8,89" fill="url(#hand-l)"/>
+    <polygon points="500,70 503.2,93 500,104 496.8,93" fill="#64748b" fill-opacity="0.45"/>
+    <circle cx="500" cy="96" r="2.8" fill="#ffffff" stroke="#334155" stroke-width="1.05"/>
+    <circle cx="500" cy="96" r="1.2" fill="#059669"/>
   </g>
+
+  <!-- LEFT WING: Crystal hexagon + botanical sage sprig -->
+  <g>
+    <g transform="translate(364, 48)" fill="none" stroke="#0284c7" stroke-opacity="0.48" stroke-width="0.95">
+      <polygon points="0,-12 10.5,-6 10.5,6 0,12 -10.5,6 -10.5,-6" fill="#e0f2fe" fill-opacity="0.5"/>
+      <path d="M-6.5 -11 L-3.5 -17.5 L-1 -11 M1 -11 L3.5 -17.5 L6.5 -11" stroke-opacity="0.45"/>
+      <circle cx="0" cy="0" r="1.5" fill="#0284c7" fill-opacity="0.72" stroke="none"/>
+    </g>
+
+    <g class="float-leaf">
+      <path d="M262 154 Q278 116 308 92" fill="none" stroke="#059669" stroke-opacity="0.48" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M276 126 C260 120, 258 107, 272 109 C280 111, 280 120, 276 126 Z" fill="#10b981" fill-opacity="0.26" stroke="#059669" stroke-opacity="0.5" stroke-width="0.8"/>
+      <path d="M287 113 C301 112, 305 124, 292 126 C285 127, 283 118, 287 113 Z" fill="#34d399" fill-opacity="0.3" stroke="#059669" stroke-opacity="0.48" stroke-width="0.8"/>
+      <path d="M306 93 C301 80, 313 76, 315 88 C316 93, 310 96, 306 93 Z" fill="#10b981" fill-opacity="0.24" stroke="#059669" stroke-opacity="0.46" stroke-width="0.8"/>
+    </g>
+  </g>
+
+  <!-- RIGHT WING: Unboxed floating sunlit ivory piano keys silhouette -->
+  <g transform="translate(652, 62)">
+    <rect x="0" y="10" width="12" height="50" rx="2" fill="url(#key-l)"/>
+    <rect x="16" y="4" width="12" height="56" rx="2" fill="url(#key-hi-l)"/>
+    <rect x="32" y="10" width="12" height="50" rx="2" fill="url(#key-l)"/>
+    <rect x="48" y="12" width="12" height="48" rx="2" fill="url(#key-l)"/>
+    <rect x="64" y="2" width="12" height="58" rx="2" fill="url(#key-hi-l)"/>
+    <rect x="80" y="10" width="12" height="50" rx="2" fill="url(#key-l)"/>
+    <rect x="96" y="14" width="12" height="46" rx="2" fill="url(#key-l)"/>
+    <rect x="10" y="5" width="7" height="25" rx="1.2" fill="#475569" fill-opacity="0.42"/>
+    <rect x="26" y="5" width="7" height="25" rx="1.2" fill="#475569" fill-opacity="0.42"/>
+    <rect x="58" y="5" width="7" height="25" rx="1.2" fill="#475569" fill-opacity="0.42"/>
+    <rect x="74" y="5" width="7" height="25" rx="1.2" fill="#475569" fill-opacity="0.42"/>
+  </g>
+
+  <!-- PANORAMIC HORIZON: Silky dawn-rose ribbon wave -->
+  <g>
+    <path d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="url(#ribbon-l)" stroke-width="6.5" stroke-opacity="0.13" stroke-linecap="round"/>
+    <path d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="url(#ribbon-l)" stroke-width="1.3" stroke-opacity="0.56" stroke-linecap="round"/>
+    <path class="ribbon-pulse" d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="#db2777" stroke-width="1.7" stroke-opacity="0.7" stroke-linecap="round"/>
+  </g>
+
+  <!-- Quiet floating timestamp -->
+  <text x="500" y="206" text-anchor="middle" class="time-whisper">12:00  ·  07:00</text>
 </svg>

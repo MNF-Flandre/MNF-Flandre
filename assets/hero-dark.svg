@@ -1,230 +1,158 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="MNF-Flandre Profile Banner Dark">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-label="MNF-Flandre Atmospheric Header Dark">
   <defs>
-    <!-- Deep nocturnal velvet-indigo background -->
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070a13"/>
-      <stop offset="52%" stop-color="#0b1020"/>
-      <stop offset="100%" stop-color="#111022"/>
-    </linearGradient>
-
-    <!-- Soft outer border sheen -->
-    <linearGradient id="border-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.28"/>
-      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.26"/>
-    </linearGradient>
-
-    <!-- Atmospheric layered nebula washes -->
-    <radialGradient id="wash-ice" cx="74%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
-      <stop offset="52%" stop-color="#4f46e5" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#070a13" stop-opacity="0"/>
+    <!-- Soft localized radial glows that fade strictly to 0 well before any SVG edge (zero rectangular box edge) -->
+    <radialGradient id="glow-center-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#4f46e5" stop-opacity="0.06"/>
+      <stop offset="85%" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="wash-twilight" cx="86%" cy="80%" r="32%">
-      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#f472b6" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#070a13" stop-opacity="0"/>
+    <radialGradient id="glow-right-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#c084fc" stop-opacity="0.04"/>
+      <stop offset="88%" stop-color="#c084fc" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="wash-emerald" cx="62%" cy="68%" r="24%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#070a13" stop-opacity="0"/>
+    <radialGradient id="glow-left-d" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.10"/>
+      <stop offset="52%" stop-color="#f43f5e" stop-opacity="0.04"/>
+      <stop offset="86%" stop-color="#10b981" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
-
-    <!-- Title pearl-ice metallic gradient -->
-    <linearGradient id="title-dark" x1="0%" y1="0%" x2="100%" y2="16%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="68%" stop-color="#dceefb"/>
-      <stop offset="100%" stop-color="#93c5fd"/>
-    </linearGradient>
-
-    <!-- Whisper-thin 5-tone silk accent bar -->
-    <linearGradient id="accent-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95"/>
-      <stop offset="28%" stop-color="#cbd5e1" stop-opacity="0.8"/>
-      <stop offset="54%" stop-color="#818cf8" stop-opacity="0.85"/>
-      <stop offset="76%" stop-color="#10b981" stop-opacity="0.75"/>
-      <stop offset="92%" stop-color="#f472b6" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
-    </linearGradient>
 
     <!-- Minimal timepiece rim -->
-    <linearGradient id="dial-rim-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="dial-rim-d" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.65"/>
-      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.5"/>
     </linearGradient>
 
     <!-- Silver lancet hand -->
-    <linearGradient id="hand-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+    <linearGradient id="hand-d" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#f8fafc"/>
       <stop offset="60%" stop-color="#cbd5e1"/>
-      <stop offset="100%" stop-color="#64748b" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.4"/>
     </linearGradient>
 
-    <!-- Silky twilight ribbon wave -->
-    <linearGradient id="ribbon-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+    <!-- Panoramic silky twilight ribbon fading cleanly to 0 at both ends -->
+    <linearGradient id="ribbon-d" gradientUnits="userSpaceOnUse" x1="80" y1="176" x2="920" y2="176">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-      <stop offset="24%" stop-color="#818cf8" stop-opacity="0.55"/>
-      <stop offset="58%" stop-color="#c084fc" stop-opacity="0.85"/>
-      <stop offset="84%" stop-color="#f472b6" stop-opacity="0.78"/>
-      <stop offset="100%" stop-color="#fda4af" stop-opacity="0"/>
+      <stop offset="16%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="42%" stop-color="#818cf8" stop-opacity="0.68"/>
+      <stop offset="68%" stop-color="#c084fc" stop-opacity="0.82"/>
+      <stop offset="86%" stop-color="#f472b6" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Soft floating key fade -->
-    <linearGradient id="key-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+    <!-- Nocturnal floating piano keys fade -->
+    <linearGradient id="key-d" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#818cf8" stop-opacity="0.42"/>
-      <stop offset="100%" stop-color="#312e81" stop-opacity="0.06"/>
+      <stop offset="82%" stop-color="#312e81" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#312e81" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="key-glow-dark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.08"/>
+    <linearGradient id="key-hi-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.56"/>
+      <stop offset="82%" stop-color="#4f46e5" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Soft glow filter -->
-    <filter id="soft-glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
+    <filter id="glow-d" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-
-    <clipPath id="card-dark">
-      <rect x="0" y="0" width="1000" height="300" rx="16"/>
-    </clipPath>
   </defs>
 
   <style>
-    .eyebrow {
+    .time-whisper {
       font-family: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Menlo, Consolas, monospace;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 500;
-      letter-spacing: 3.4px;
-      fill: #94a3b8;
-    }
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 50px;
-      font-weight: 700;
-      letter-spacing: -1px;
-    }
-    .tagline {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      font-weight: 400;
-      letter-spacing: 0.35px;
-      fill: #94a3b8;
-    }
-    .domains {
-      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Helvetica, Arial, sans-serif;
-      font-size: 12.5px;
-      font-weight: 500;
-      letter-spacing: 1.4px;
+      letter-spacing: 3.6px;
       fill: #64748b;
     }
     .breathe { animation: breathe 8s ease-in-out infinite; }
-    .dot-pulse { transform-origin: 62px 62px; animation: ping 3.2s cubic-bezier(0, 0, 0.2, 1) infinite; }
-    .orbit-slow { transform-origin: 756px 140px; animation: spin 64s linear infinite; }
+    .orbit-slow { transform-origin: 500px 96px; animation: spin 64s linear infinite; }
     .float-a { animation: float-y 5.2s ease-in-out infinite; }
     .float-b { animation: float-y 6.2s ease-in-out infinite; animation-delay: -2.1s; }
-    .ribbon-pulse { stroke-dasharray: 110 420; animation: glide 6.4s ease-in-out infinite; }
+    .ribbon-pulse { stroke-dasharray: 130 740; animation: glide 7.2s ease-in-out infinite; }
 
     @keyframes breathe { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
-    @keyframes ping { 0% { transform: scale(1); opacity: 0.75; } 75%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes float-y { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-    @keyframes glide { from { stroke-dashoffset: 530; } to { stroke-dashoffset: 0; } }
+    @keyframes glide { from { stroke-dashoffset: 870; } to { stroke-dashoffset: 0; } }
   </style>
 
-  <g clip-path="url(#card-dark)">
-    <!-- Soft layered nocturnal canvas (no grid, no box frames) -->
-    <rect width="1000" height="300" fill="url(#bg-dark)"/>
-    <rect class="breathe" width="1000" height="300" fill="url(#wash-ice)"/>
-    <rect class="breathe" width="1000" height="300" fill="url(#wash-twilight)"/>
-    <rect width="1000" height="300" fill="url(#wash-emerald)"/>
+  <!-- 100% transparent background: only localized ambient light blooms -->
+  <ellipse class="breathe" cx="500" cy="96" rx="190" ry="86" fill="url(#glow-center-d)"/>
+  <ellipse class="breathe" cx="706" cy="94" rx="120" ry="66" fill="url(#glow-right-d)"/>
+  <ellipse cx="284" cy="126" rx="108" ry="64" fill="url(#glow-left-d)"/>
 
-    <!-- RIGHT SCULPTURAL ATMOSPHERE -->
-    <g>
-      <!-- Whisper-light outer lunar orbit with single drifting star -->
-      <g class="orbit-slow">
-        <circle cx="756" cy="140" r="88" fill="none" stroke="#93c5fd" stroke-opacity="0.14" stroke-width="0.9"/>
-        <circle cx="844" cy="140" r="2.2" fill="#bae6fd" fill-opacity="0.8"/>
-        <circle cx="668" cy="140" r="1.5" fill="#f472b6" fill-opacity="0.65"/>
-      </g>
-
-      <!-- Minimalist lunar timepiece (00:00) -->
-      <circle cx="756" cy="140" r="58" fill="#090e1d" fill-opacity="0.62" stroke="url(#dial-rim-dark)" stroke-width="1.2" filter="url(#soft-glow)"/>
-      <!-- 4 subtle cardinal points -->
-      <circle cx="756" cy="91" r="1.5" fill="#e2e8f0" fill-opacity="0.8"/>
-      <circle cx="756" cy="189" r="1.2" fill="#94a3b8" fill-opacity="0.45"/>
-      <circle cx="707" cy="140" r="1.2" fill="#94a3b8" fill-opacity="0.45"/>
-      <circle cx="805" cy="140" r="1.2" fill="#94a3b8" fill-opacity="0.45"/>
-      <!-- Poised silver lancet hands at 00:00 -->
-      <polygon points="756,96 758.4,132 756,144 753.6,132" fill="url(#hand-dark)"/>
-      <polygon points="756,109 759.6,136 756,149 752.4,136" fill="#94a3b8" fill-opacity="0.52"/>
-      <circle cx="756" cy="140" r="3" fill="#0b1020" stroke="#e2e8f0" stroke-width="1.1"/>
-      <circle cx="756" cy="140" r="1.2" fill="#38bdf8"/>
-
-      <!-- Quiet translucent geometric crystal crest (upper-left of dial) -->
-      <g transform="translate(650, 74)" fill="none" stroke="#7dd3fc" stroke-opacity="0.48" stroke-width="1">
-        <polygon points="0,-13 11.5,-6.5 11.5,6.5 0,13 -11.5,6.5 -11.5,-6.5" fill="#38bdf8" fill-opacity="0.06"/>
-        <path d="M-7 -12 L-4 -19 L-1 -12 M1 -12 L4 -19 L7 -12" stroke-opacity="0.42"/>
-        <circle cx="0" cy="0" r="1.6" fill="#7dd3fc" fill-opacity="0.7" stroke="none"/>
-      </g>
-
-      <!-- Nocturnal floating piano keys silhouette (upper-right, unboxed) -->
-      <g transform="translate(848, 64)">
-        <rect x="0" y="10" width="11" height="44" rx="2" fill="url(#key-dark)"/>
-        <rect x="14" y="6" width="11" height="48" rx="2" fill="url(#key-glow-dark)"/>
-        <rect x="28" y="10" width="11" height="44" rx="2" fill="url(#key-dark)"/>
-        <rect x="42" y="12" width="11" height="42" rx="2" fill="url(#key-dark)"/>
-        <rect x="56" y="4" width="11" height="50" rx="2" fill="url(#key-glow-dark)"/>
-        <rect x="70" y="10" width="11" height="44" rx="2" fill="url(#key-dark)"/>
-        <rect x="84" y="14" width="11" height="40" rx="2" fill="url(#key-dark)"/>
-        <!-- Soft dark upper keys -->
-        <rect x="9" y="6" width="6.5" height="22" rx="1.2" fill="#070a14" fill-opacity="0.88" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
-        <rect x="23" y="6" width="6.5" height="22" rx="1.2" fill="#070a14" fill-opacity="0.88" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
-        <rect x="51" y="6" width="6.5" height="22" rx="1.2" fill="#070a14" fill-opacity="0.88" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
-        <rect x="65" y="6" width="6.5" height="22" rx="1.2" fill="#070a14" fill-opacity="0.88" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
-      </g>
-
-      <!-- Two whisper-thin silk threads & glowing pearls (left of dial, dark duality) -->
-      <g>
-        <path d="M598 134 Q620 124 642 134" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="0.8"/>
-        <g class="float-a">
-          <line x1="608" y1="130" x2="608" y2="180" stroke="#f43f5e" stroke-opacity="0.34" stroke-width="0.75"/>
-          <circle cx="608" cy="184" r="5" fill="#f43f5e" fill-opacity="0.18" filter="url(#soft-glow)"/>
-          <circle cx="608" cy="184" r="2.6" fill="#fb7185"/>
-        </g>
-        <g class="float-b">
-          <line x1="632" y1="130" x2="632" y2="202" stroke="#10b981" stroke-opacity="0.34" stroke-width="0.75"/>
-          <circle cx="632" cy="206" r="5" fill="#10b981" fill-opacity="0.18" filter="url(#soft-glow)"/>
-          <circle cx="632" cy="206" r="2.6" fill="#34d399"/>
-        </g>
-      </g>
-
-      <!-- Single silky twilight-rose ribbon sweeping smoothly across the lower-right horizon -->
-      <g>
-        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-dark)" stroke-width="7" stroke-opacity="0.15" stroke-linecap="round"/>
-        <path d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="url(#ribbon-dark)" stroke-width="1.35" stroke-opacity="0.6" stroke-linecap="round"/>
-        <path class="ribbon-pulse" d="M558 248 C638 222, 706 268, 788 242 C854 221, 906 254, 958 234" fill="none" stroke="#f9a8d4" stroke-width="1.9" stroke-opacity="0.88" stroke-linecap="round"/>
-      </g>
+  <!-- CENTER: Ethereal minimalist lunar timepiece (00:00) -->
+  <g>
+    <g class="orbit-slow">
+      <circle cx="500" cy="96" r="74" fill="none" stroke="#93c5fd" stroke-opacity="0.15" stroke-width="0.85"/>
+      <circle cx="574" cy="96" r="2.1" fill="#bae6fd" fill-opacity="0.82"/>
+      <circle cx="426" cy="96" r="1.5" fill="#f472b6" fill-opacity="0.68"/>
     </g>
 
-    <!-- LEFT MINIMAL EDITORIAL TYPOGRAPHY -->
-    <g>
-      <circle class="dot-pulse" cx="62" cy="62" r="3" fill="none" stroke="#38bdf8" stroke-width="1"/>
-      <circle cx="62" cy="62" r="2.8" fill="#38bdf8"/>
-      <text x="78" y="66" class="eyebrow">00:00  ·  25:00</text>
+    <circle cx="500" cy="96" r="49" fill="#0d1117" fill-opacity="0.45" stroke="url(#dial-rim-d)" stroke-width="1.15" filter="url(#glow-d)"/>
+    <circle cx="500" cy="55" r="1.4" fill="#e2e8f0" fill-opacity="0.82"/>
+    <circle cx="500" cy="137" r="1.1" fill="#94a3b8" fill-opacity="0.42"/>
+    <circle cx="459" cy="96" r="1.1" fill="#94a3b8" fill-opacity="0.42"/>
+    <circle cx="541" cy="96" r="1.1" fill="#94a3b8" fill-opacity="0.42"/>
 
-      <text x="58" y="138" class="title" fill="url(#title-dark)">MNF-Flandre</text>
-      <rect x="60" y="160" width="184" height="1.8" rx="0.9" fill="url(#accent-dark)"/>
-
-      <text x="60" y="198" class="tagline">Study hard for hard study.</text>
-      <text x="60" y="248" class="domains">Quant   ·   AI Agents   ·   Systems</text>
-    </g>
-
-    <!-- Whisper-thin outer frame -->
-    <rect x="0.75" y="0.75" width="998.5" height="298.5" rx="15.5" fill="none" stroke="url(#border-dark)" stroke-width="1"/>
+    <polygon points="500,59 502.2,89 500,100 497.8,89" fill="url(#hand-d)"/>
+    <polygon points="500,70 503.2,93 500,104 496.8,93" fill="#94a3b8" fill-opacity="0.5"/>
+    <circle cx="500" cy="96" r="2.8" fill="#0d1117" stroke="#e2e8f0" stroke-width="1.05"/>
+    <circle cx="500" cy="96" r="1.15" fill="#38bdf8"/>
   </g>
+
+  <!-- LEFT WING: Frosted crystal hexagon + two whisper-thin silk threads with glowing pearls -->
+  <g>
+    <g transform="translate(364, 48)" fill="none" stroke="#7dd3fc" stroke-opacity="0.48" stroke-width="0.95">
+      <polygon points="0,-12 10.5,-6 10.5,6 0,12 -10.5,6 -10.5,-6" fill="#38bdf8" fill-opacity="0.06"/>
+      <path d="M-6.5 -11 L-3.5 -17.5 L-1 -11 M1 -11 L3.5 -17.5 L6.5 -11" stroke-opacity="0.42"/>
+      <circle cx="0" cy="0" r="1.5" fill="#7dd3fc" fill-opacity="0.72" stroke="none"/>
+    </g>
+
+    <path d="M258 84 Q282 74 306 84" fill="none" stroke="#94a3b8" stroke-opacity="0.22" stroke-width="0.8"/>
+    <g class="float-a">
+      <line x1="270" y1="80" x2="270" y2="128" stroke="#f43f5e" stroke-opacity="0.34" stroke-width="0.75"/>
+      <circle cx="270" cy="132" r="4.8" fill="#f43f5e" fill-opacity="0.2" filter="url(#glow-d)"/>
+      <circle cx="270" cy="132" r="2.5" fill="#fb7185"/>
+    </g>
+    <g class="float-b">
+      <line x1="296" y1="80" x2="296" y2="146" stroke="#10b981" stroke-opacity="0.34" stroke-width="0.75"/>
+      <circle cx="296" cy="150" r="4.8" fill="#10b981" fill-opacity="0.2" filter="url(#glow-d)"/>
+      <circle cx="296" cy="150" r="2.5" fill="#34d399"/>
+    </g>
+  </g>
+
+  <!-- RIGHT WING: Unboxed floating nocturnal piano keys silhouette -->
+  <g transform="translate(652, 62)">
+    <rect x="0" y="10" width="12" height="50" rx="2" fill="url(#key-d)"/>
+    <rect x="16" y="4" width="12" height="56" rx="2" fill="url(#key-hi-d)"/>
+    <rect x="32" y="10" width="12" height="50" rx="2" fill="url(#key-d)"/>
+    <rect x="48" y="12" width="12" height="48" rx="2" fill="url(#key-d)"/>
+    <rect x="64" y="2" width="12" height="58" rx="2" fill="url(#key-hi-d)"/>
+    <rect x="80" y="10" width="12" height="50" rx="2" fill="url(#key-d)"/>
+    <rect x="96" y="14" width="12" height="46" rx="2" fill="url(#key-d)"/>
+    <rect x="10" y="5" width="7" height="25" rx="1.2" fill="#0d1117" fill-opacity="0.86" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
+    <rect x="26" y="5" width="7" height="25" rx="1.2" fill="#0d1117" fill-opacity="0.86" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
+    <rect x="58" y="5" width="7" height="25" rx="1.2" fill="#0d1117" fill-opacity="0.86" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
+    <rect x="74" y="5" width="7" height="25" rx="1.2" fill="#0d1117" fill-opacity="0.86" stroke="#6366f1" stroke-opacity="0.28" stroke-width="0.6"/>
+  </g>
+
+  <!-- PANORAMIC HORIZON: Single silky twilight ribbon wave -->
+  <g>
+    <path d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="url(#ribbon-d)" stroke-width="6.5" stroke-opacity="0.14" stroke-linecap="round"/>
+    <path d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="url(#ribbon-d)" stroke-width="1.3" stroke-opacity="0.62" stroke-linecap="round"/>
+    <path class="ribbon-pulse" d="M84 176 C220 156, 340 194, 500 176 C660 158, 780 192, 916 172" fill="none" stroke="#f9a8d4" stroke-width="1.8" stroke-opacity="0.85" stroke-linecap="round"/>
+  </g>
+
+  <!-- Quiet floating timestamp -->
+  <text x="500" y="206" text-anchor="middle" class="time-whisper">00:00  ·  25:00</text>
 </svg>
